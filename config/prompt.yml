@@ -1,0 +1,8 @@
+# Prompt rendering options.
+prompt_symbol: ">"
+separator: " "
+show_git: true
+show_exit: true
+git_prefix: "git:"
+exit_prefix: "exit:"
+max_branch_length: 32
